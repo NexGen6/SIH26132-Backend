@@ -1,4 +1,4 @@
-# SIH2026 Backend Engine 🚀
+# SIH2026 Backend Engine 
 
 This repository contains the backend engine for the **Smart India Hackathon (SIH 2026)** project. It is built using **Node.js** and **Express**.
 
